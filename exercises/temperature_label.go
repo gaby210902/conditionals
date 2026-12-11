@@ -5,5 +5,11 @@ package exercises
 //
 // TODO
 func TemperatureLabel(celsius int) string {
-	return ""
+	if celsius < 0 { // wenn die Temp weniger als 0 ist
+		return "freezing"
+	}
+	if celsius < 20 { // wenn die Temp weniger als 20 ist
+		return "cold"
+	}
+	return "warm" // wenn Temp die andere Temp hat
 }
